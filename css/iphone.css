@@ -1,0 +1,8 @@
+@supports (-webkit-touch-callout: none) {
+  .background {
+    background-image: url(../img/backgroundIphone.jpg);
+    background-attachment: scroll;
+    background-size: cover;
+    background-position: center;
+  }
+}/*# sourceMappingURL=iphone.css.map */

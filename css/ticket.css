@@ -1,0 +1,152 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap");
+body {
+  background-image: url(../img/ticket_bg.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.header {
+  display: flex;
+  max-width: 1110px;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  margin: 30px auto;
+}
+.header img {
+  width: 74px;
+  height: 34px;
+}
+.header ul {
+  list-style: none;
+  max-width: 100px;
+}
+.header ul li {
+  font-family: "Orbitron", sans-serif;
+  max-width: inherit;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  color: white;
+  text-transform: uppercase;
+  font-size: 18px;
+  font-weight: 600;
+  text-shadow: 0 0 5px black;
+}
+.header ul li a {
+  transition: all 0.4s ease;
+  cursor: pointer;
+  color: white;
+  text-decoration: none;
+}
+.header ul li a:hover {
+  transition: all 0.4s ease;
+  color: rgb(120, 78, 0);
+  text-shadow: 0 0 5px rgb(241, 195, 111), 0 0 10px rgb(241, 195, 111), 0 0 15px rgb(241, 195, 111), 0 0 20px rgb(241, 195, 111);
+}
+
+.tickets {
+  margin: 120px auto;
+  max-width: 1200px;
+  padding: 0 20px;
+  text-align: center;
+}
+.tickets .title {
+  color: white;
+  font-size: 46px;
+  margin-bottom: 60px;
+}
+.tickets .title span {
+  color: rgb(241, 195, 111);
+  text-shadow: 0 0 10px rgb(241, 195, 111), 0 0 20px rgb(241, 195, 111);
+}
+
+/* container */
+.ticket-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* card */
+.ticket-card {
+  flex: 1;
+  padding: 40px 30px;
+  border-radius: 30px;
+  background: rgba(40, 40, 40, 0.3);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+  transition: 0.4s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.ticket-card h2 {
+  color: white;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+.ticket-card .price {
+  font-size: 48px;
+  color: rgb(241, 195, 111);
+  margin-bottom: 30px;
+  text-shadow: 0 0 10px rgb(241, 195, 111);
+}
+.ticket-card ul {
+  list-style: none;
+  margin-bottom: 40px;
+  padding: 0;
+  text-align: center;
+}
+.ticket-card ul li {
+  color: white;
+  font-size: 16px;
+  margin: 12px 0;
+}
+.ticket-card button {
+  width: 100%;
+  height: 60px;
+  font-family: "Orbitron", sans-serif;
+  font-size: 18px;
+  border-radius: 15px;
+  border: 3px solid rgb(241, 195, 111);
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  transition: 0.4s;
+}
+.ticket-card button:hover {
+  background: rgb(241, 195, 111);
+  color: black;
+  box-shadow: 0 0 10px rgb(241, 195, 111), 0 0 25px rgb(241, 195, 111);
+}
+
+/* hover animation */
+.ticket-card:hover {
+  transform: translateY(-15px) scale(1.05);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.7), 0 0 40px rgba(241, 195, 111, 0.4);
+}
+
+/* premium highlight */
+.premium {
+  border: 3px solid rgb(241, 195, 111);
+}
+
+/* responsive */
+@media (max-width: 1000px) {
+  .ticket-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .ticket-card {
+    max-width: 500px;
+    width: 100%;
+  }
+}
+@media (max-width: 500px) {
+  .title {
+    font-size: 32px;
+  }
+  .price {
+    font-size: 36px;
+  }
+}/*# sourceMappingURL=ticket.css.map */
